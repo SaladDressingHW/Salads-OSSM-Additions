@@ -9,4 +9,5 @@ Changes are made to better bit the Capstan XL.
 | M6x20 | Hex Cap | 4      | 2x Assembly <br>2x Mounting to 4040 |
 | M4x30 | Hex Cap | 2      | Clamping Mechanism                  |
 | M4x12 | Hex Cap | 1      | Clamping Mechanism                  |
+
 Assembly should be self explanatory. Take a look at the STEP file included if you are confused!
